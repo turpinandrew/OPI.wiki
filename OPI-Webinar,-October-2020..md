@@ -7,3 +7,5 @@
 
 
 ## Machine specific features
+
+## List of attendees
