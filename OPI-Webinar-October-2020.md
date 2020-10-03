@@ -13,6 +13,6 @@ This page summarises the discussion that took place at the 10th Birthday Celebra
 ## What about imaging?
 ### Useful tips
  
-Giovanni M reports that he has had good results using the R package RNiftyReg for aligning Compass red-free images with the Spectralis infr-red images.
+Giovanni M reports that he has had good results using the R package [RNiftyReg](https://cran.r-project.org/web/packages/RNiftyReg/index.html) for aligning Compass red-free images with the Spectralis infr-red images.
 
 ## List of attendees
