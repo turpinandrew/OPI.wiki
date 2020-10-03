@@ -8,4 +8,6 @@
 
 ## Machine specific features
 
+## What about imaging?
+
 ## List of attendees
