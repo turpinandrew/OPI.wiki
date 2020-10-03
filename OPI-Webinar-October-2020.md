@@ -2,7 +2,7 @@
 
 
 
-## Features to add to visualfields package
+## Features to add to visualFields package
 
 
 
